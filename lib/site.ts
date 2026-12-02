@@ -147,7 +147,7 @@ export const PAGES: readonly SitePage[] = [
     title: "Pricing",
     label: "Pricing",
     description:
-      "Axon is free with your own API key. An Axon account adds a daily allowance of hosted prompts, with paid plans for more.",
+      "Axon is free: use your own API key, or a free Axon account with a daily allowance of hosted prompts.",
     updated: "2026-10-27",
     priority: 0.7,
     changeFrequency: "monthly",

@@ -82,8 +82,8 @@ export default function PrivacyPage() {
                 allowance.
               </li>
               <li>
-                <strong>Payments</strong>: paid plans are billed by Razorpay. We keep the
-                subscription&apos;s status and dates; card details go to Razorpay and not to us.
+                <strong>Payments</strong>: Axon is free today. If paid plans launch, they will be
+                billed by Razorpay; card details would go to Razorpay and not to us.
               </li>
               <li>
                 <strong>Your own keys</strong>: {DATA.keys}

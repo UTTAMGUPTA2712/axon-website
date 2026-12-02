@@ -27,6 +27,16 @@ function OwnKey() {
   );
 }
 
+/** Paid plans are planned, not on sale, so this row never carries a price. */
+function Planned() {
+  return (
+    <div>
+      <b>Pro</b>
+      <span>Planned for later, not available yet. Axon is free today</span>
+    </div>
+  );
+}
+
 /** Written out in full, because the page has to say what the plans are whether or not the API answers. */
 export function PlansFallback() {
   return (
@@ -35,11 +45,8 @@ export function PlansFallback() {
         <b>Free</b>
         <span>A daily allowance of prompts, enough to decide whether Axon is for you</span>
       </div>
-      <div>
-        <b>Paid</b>
-        <span>No daily limit. Current pricing is on the account page</span>
-      </div>
       <OwnKey />
+      <Planned />
     </div>
   );
 }
@@ -59,6 +66,7 @@ export async function Plans() {
         </div>
       ))}
       <OwnKey />
+      <Planned />
     </div>
   );
 }
